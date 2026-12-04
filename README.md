@@ -43,5 +43,5 @@ stockPricePrediction/
 
 1. Repo Clone Karo
 ```bash
-git clone https://github.com/TanmayChaturvedi11/StockPricePrediction.git
 cd StockPricePrediction
+git clone https://github.com/samiksha22-edu/StockPricePrediction.git
